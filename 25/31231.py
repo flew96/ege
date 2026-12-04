@@ -6,9 +6,9 @@ def isPrime(num: int):
 
 def check16(num: int):
     c16 = str(num).count("16") == 1
-    # c61 = str(num).count("61") == 1
+    c61 = str(num).count("61") == 1
 
-    return (c16 == 1)
+    return (c16 + c61 == 1)
 
 def check(num):
     for i in range(2, int(num**0.5)+1):

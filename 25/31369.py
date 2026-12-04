@@ -1,10 +1,22 @@
-def p(x):
-    for i in range(2,int(x**0.5)+1):
-        if x%i==0:
-            return [i]+p(x//i)
-    return [x]
+def isPrime(num: int):
+    for i in range(2, int(num**0.5)+1):
+        if num % i == 0:
+            return False
+    return True
 
-for x in range(2_726_695_892,2_800_000_000):
-    d = p(x)
-    if len(d)==2 and str(d[0]).count('67')==1 and str(d[1]).count('67')==1:
-        print(x,min(d))
+def check(num: int):
+    for i in range(2, int(num**0.5)+1):
+        if (num%i == 0):
+            if (str(i).count("67") == 1) and (str(num//i).count("67") == 1) and isPrime(i) and isPrime(num//i):
+                return True, i
+    return False, 0
+
+
+limit = 5
+for num in range(2_726_695_892, 10**11):
+    res, delitel = check(num)
+    if res:
+        print(num, delitel)
+        limit -= 1
+        if (limit == 0):
+            break
