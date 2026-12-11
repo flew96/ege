@@ -13,7 +13,7 @@ print(bin_mask)
 
 count = 0
 left = "10101100000100001010"
-for i in range(2**12):
+for i in range(2 ** 12):
     a = left + bin(i)[2:]
     if a.count("1") % 2 == 0:
         count += 1
