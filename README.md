@@ -1,7 +1,7 @@
 ## 📊 Статистика
 
 <!-- EGE_STATS_START -->
-![Всего решено задач: 359](https://img.shields.io/badge/%D0%92%D1%81%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-359-6366f1?style=for-the-badge&labelColor=1e293b) ![Решено вариантов: 13](https://img.shields.io/badge/%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%BE%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2-13-14b8a6?style=for-the-badge&labelColor=1e293b)
+![Всего решено задач: 360](https://img.shields.io/badge/%D0%92%D1%81%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-360-6366f1?style=for-the-badge&labelColor=1e293b) ![Решено вариантов: 13](https://img.shields.io/badge/%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%BE%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2-13-14b8a6?style=for-the-badge&labelColor=1e293b)
 
 ### Решения по заданиям
 
@@ -28,7 +28,7 @@
 | 22 | 7 |
 | 23 | 9 |
 | 24 | 13 |
-| 25 | 6 |
+| 25 | 7 |
 
 <sub>Учитываются отдельные задачи и задачи из вариантов. Файл с задачами 19–21 засчитывается за каждую из трёх.</sub>
 <!-- EGE_STATS_END -->
